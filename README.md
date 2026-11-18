@@ -40,3 +40,19 @@ A Task Management REST API using Java and Spring Boot.
 
 Phase 1 - Git Fundamentals
 
+
+
+
+
+\## API Endpoints (Planned)
+
+
+
+\- POST /api/tasks - Create a task
+
+\- GET /api/tasks - Retrieve all tasks
+
+\- PUT /api/tasks/{id} - Update a task
+
+\- DELETE /api/tasks/{id} - Delete a task
+
