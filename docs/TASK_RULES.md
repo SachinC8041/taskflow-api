@@ -2,5 +2,5 @@
 
 
 
-Task rule: A task has a title.
+Task rule: A task has a title and a priority.
 
